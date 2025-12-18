@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+.anuncio{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+}
+.anuncio span{
+    text-decoration: underline;
+}
+
+.top-nav{
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.top-nav .top-right ul{
+    display: flex;
+    gap: 50px;
+    padding-left: 70px;
+    padding-right: 30px;
+    list-style: none;
+
+}
+
+.top-nav .search input{
+    border-radius: 10px;
+    border: none;
+    background-color:azure;
+    height: 30px;
+    width: 300px;
+    text-align: center;
+}
+
+.top-left h1{
+    font-family: "lilita one";
+}
+.information{
+    background-image: url(../Alkosto/imgAlkosto/Rectangle\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    }
+
+.information h1{
+    font-family: "lilita one";
+    font-size: 64px;
+    text-align: start;
+    margin-top: 30px;
+}
+
+.izquierda p {
+    margin-top: 30px;
+    font-family: "ubuntu";
+}
+.izquierda button{
+    border-radius: 20px;
+    height: 60px;
+    width: 200px;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    font-family:'ubuntu';
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.informacionc{
+    display: flex;
+    gap: 30px;
+}
+.informacionc .abajo h2{
+    font-family: "lilita one";
+    font-size: 30px;
+    margin-top: 30px;
+}
